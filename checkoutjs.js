@@ -877,7 +877,7 @@ function setupPlaceOrder() {
             ========================================== */
 
             window.location.href =
-                "home.html";
+                "index.html";
 
         }
     );

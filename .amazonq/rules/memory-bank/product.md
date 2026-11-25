@@ -20,7 +20,7 @@ A multi-page static e-commerce website for a luxury jewellery store. The site al
 - **Contact Form**: Contact page with form validation
 - **About Page**: Brand story and team information
 - **Back-to-Top Button**: Appears on scroll across all pages
-- **Discount Promotions**: 25% discount on making charges highlighted on home page
+- **Discount Promotions**: 25% discount on making charges highlighted on index page
 
 ## Product Catalogue
 Products are stored in `products.json` with fields:
@@ -38,7 +38,7 @@ Price range: $240 – $525
 ## Pages
 | Page | File |
 |------|------|
-| Home | `home.html` |
+| Home | `index.html` |
 | Shop | `shop.html` |
 | Product Details | `productsdetails.html` |
 | Cart View | `cartView.html` |

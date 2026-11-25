@@ -1,4 +1,4 @@
-body.home-page {
+body.index-page {
   font-family: 'Montserrat', sans-serif;
   background: #f8f3ee;
   color: #1a1a1a;
@@ -454,23 +454,23 @@ img {
 
 @media (max-width: 767.98px) {
 
-  body.home-page {
+  body.index-page {
     width: 100%;
     overflow-x: hidden;
     background: #f8f3ee;
   }
 
-  body.home-page .container,
-  body.home-page .container-fluid {
+  body.index-page .container,
+  body.index-page .container-fluid {
     max-width: 100%;
   }
 
-  body.home-page .row {
+  body.index-page .row {
     margin-left: 0;
     margin-right: 0;
   }
 
-  body.home-page img {
+  body.index-page img {
     max-width: 100%;
   }
 
@@ -603,7 +603,7 @@ img {
 
   /* SHOP BY CATEGORY */
 
-  body.home-page section:nth-of-type(2) .row > div {
+  body.index-page section:nth-of-type(2) .row > div {
     width: 50%;
     padding: 0 7px;
   }
@@ -626,14 +626,14 @@ img {
     line-height: 1.4;
   }
 
-  body.home-page section:nth-of-type(3) p {
+  body.index-page section:nth-of-type(3) p {
     font-size: 15px;
     line-height: 1.7;
   }
 
   /* NEW ARRIVALS */
 
-  body.home-page section:nth-of-type(4) .row > div {
+  body.index-page section:nth-of-type(4) .row > div {
     width: 50%;
     padding: 0 8px;
   }
@@ -644,7 +644,7 @@ img {
     object-fit: cover;
   }
 
-  body.home-page section:nth-of-type(4) h5 {
+  body.index-page section:nth-of-type(4) h5 {
     font-size: 15px;
     line-height: 1.4;
   }
