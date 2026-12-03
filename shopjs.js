@@ -350,8 +350,20 @@ function renderProducts(products) {
             price.textContent = money(product.price);
         }
 
-        namePrice.append(title, price);
-        info.append(namePrice);
+        const descText = product.description ||
+            "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.";
+
+        card.dataset.description = descText;
+
+        const desc = document.createElement("p");
+        desc.className = "product-list-description";
+        desc.textContent = descText;
+
+        const category = document.createElement("p");
+        category.className = "product-category";
+        category.textContent = product.category || "";
+
+        info.append(category, title, price, desc);
         card.append(imageBox, info);
 
         // ==========================================
@@ -553,10 +565,13 @@ function renderProducts(products) {
                                        class="text-secondary"></p>
 
                                     <h2 id="quickViewName"
-                                        class="mb-3"></h2>
+                                        class="mb-3" style="font-size:18px;"></h2>
 
                                     <h4 id="quickViewPrice"
                                         class="mb-4"></h4>
+
+                                    <p id="quickViewDescription"
+                                       class="text-secondary mb-4"></p>
 
                                     <button type="button"
                                             id="quickViewAddCart"
@@ -597,6 +612,12 @@ function renderProducts(products) {
 
         document.getElementById("quickViewPrice").textContent =
             money(getProductPrice(card));
+
+        const descEl = document.getElementById("quickViewDescription");
+        if (descEl) {
+            descEl.textContent = card.dataset.description ||
+                "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.";
+        }
 
         const modalImage =
             document.getElementById("quickViewImage");

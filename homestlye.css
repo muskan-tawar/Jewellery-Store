@@ -832,6 +832,16 @@ img {
     margin: 0 auto;
     display: block;
   }
+
+footer .text-center {
+  display: flex;
+  justify-content: center;
+}
+
+footer .text-center img {
+  margin: 0 auto;
+  display: block;
+}
 }
 
 /* SMALL MOBILE */

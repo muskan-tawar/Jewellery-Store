@@ -7,7 +7,8 @@
     "oldPrice": null,
     "discount": null,
     "image": "imgs/product-010-300x300.jpg",
-    "order": 1
+    "order": 1,
+    "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat."
   },
   {
     "id": "product2",
@@ -17,7 +18,8 @@
     "oldPrice": null,
     "discount": null,
     "image": "imgs/product-005-300x300.jpg",
-    "order": 2
+    "order": 2,
+    "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat."
   },
   {
     "id": "product3",
@@ -27,7 +29,8 @@
     "oldPrice": 325,
     "discount": 26,
     "image": "imgs/product-03.jpg",
-    "order": 3
+    "order": 3,
+    "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat."
   },
   {
     "id": "product4",
@@ -37,7 +40,8 @@
     "oldPrice": 375,
     "discount": 29,
     "image": "imgs/product-02.jpg",
-    "order": 4
+    "order": 4,
+    "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat."
   },
   {
     "id": "product5",
@@ -47,7 +51,8 @@
     "oldPrice": 450,
     "discount": 13,
     "image": "imgs/product-03.jpg",
-    "order": 5
+    "order": 5,
+    "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat."
   },
   {
     "id": "product6",
@@ -57,7 +62,8 @@
     "oldPrice": 525,
     "discount": 29,
     "image": "imgs/product-04.jpg",
-    "order": 6
+    "order": 6,
+    "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat."
   },
   {
     "id": "product7",
@@ -67,7 +73,8 @@
     "oldPrice": null,
     "discount": null,
     "image": "imgs/product-009-300x300.jpg",
-    "order": 7
+    "order": 7,
+    "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat."
   },
   {
     "id": "product8",
@@ -77,7 +84,8 @@
     "oldPrice": null,
     "discount": null,
     "image": "imgs/product-06.jpg",
-    "order": 8
+    "order": 8,
+    "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat."
   },
   {
     "id": "product9",
@@ -87,7 +95,8 @@
     "oldPrice": null,
     "discount": null,
     "image": "imgs/product-14-300x300.jpg",
-    "order": 9
+    "order": 9,
+    "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat."
   },
   {
     "id": "product10",
@@ -97,7 +106,8 @@
     "oldPrice": null,
     "discount": null,
     "image": "imgs/product-011.jpg",
-    "order": 10
+    "order": 10,
+    "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat."
   },
   {
     "id": "product11",
@@ -107,7 +117,8 @@
     "oldPrice": null,
     "discount": null,
     "image": "imgs/product-07.jpg",
-    "order": 11
+    "order": 11,
+    "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat."
   },
   {
     "id": "product12",
@@ -117,7 +128,8 @@
     "oldPrice": null,
     "discount": null,
     "image": "imgs/product-008.jpg",
-    "order": 12
+    "order": 12,
+    "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat."
   },
   {
     "id": "product13",
@@ -127,7 +139,8 @@
     "oldPrice": null,
     "discount": null,
     "image": "imgs/product-13-300x300.jpg",
-    "order": 13
+    "order": 13,
+    "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat."
   },
   {
     "id": "product14",
@@ -137,7 +150,8 @@
     "oldPrice": null,
     "discount": null,
     "image": "imgs/erring1.jpg",
-    "order": 14
+    "order": 14,
+    "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat."
   },
   {
     "id": "product15",
@@ -147,7 +161,8 @@
     "oldPrice": null,
     "discount": null,
     "image": "imgs/neckless2.jpg",
-    "order": 15
+    "order": 15,
+    "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat."
   },
   {
     "id": "product16",
@@ -157,7 +172,8 @@
     "oldPrice": null,
     "discount": null,
     "image": "imgs/ring1.jpg",
-    "order": 16
+    "order": 16,
+    "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat."
   },
   {
     "id": "product17",
@@ -167,7 +183,8 @@
     "oldPrice": null,
     "discount": null,
     "image": "imgs/ring2.jpg",
-    "order": 17
+    "order": 17,
+    "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat."
   },
   {
     "id": "product18",
@@ -177,7 +194,8 @@
     "oldPrice": null,
     "discount": null,
     "image": "imgs/ring3.jpg",
-    "order": 18
+    "order": 18,
+    "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat."
   },
   {
     "id": "product19",
@@ -187,7 +205,8 @@
     "oldPrice": null,
     "discount": null,
     "image": "imgs/ring4.jpg",
-    "order": 19
+    "order": 19,
+    "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat."
   },
   {
     "id": "product20",
@@ -197,7 +216,8 @@
     "oldPrice": null,
     "discount": null,
     "image": "imgs/earring2.jpg",
-    "order": 20
+    "order": 20,
+    "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat."
   },
   {
     "id": "product21",
@@ -207,7 +227,8 @@
     "oldPrice": null,
     "discount": null,
     "image": "imgs/earring3.jpg",
-    "order": 21
+    "order": 21,
+    "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat."
   },
   {
     "id": "product22",
@@ -217,7 +238,8 @@
     "oldPrice": null,
     "discount": null,
     "image": "imgs/earring4.jpg",
-    "order": 22
+    "order": 22,
+    "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat."
   },
   {
     "id": "product23",
@@ -227,7 +249,8 @@
     "oldPrice": null,
     "discount": null,
     "image": "imgs/neckless3.jpg",
-    "order": 23
+    "order": 23,
+    "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat."
   },
   {
     "id": "product24",
@@ -237,6 +260,7 @@
     "oldPrice": null,
     "discount": null,
     "image": "imgs/neckless4.jpg",
-    "order": 24
+    "order": 24,
+    "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat."
   }
 ]
